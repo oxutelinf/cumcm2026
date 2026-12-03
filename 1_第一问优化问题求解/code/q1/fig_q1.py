@@ -8,7 +8,7 @@
 无面板字母, 中文短标题, 仅 PNG 300dpi, 全宽 15cm。
 输入: results/q1_dispatch.csv (solve_q1.py 产出)
 输出: figures/{fig_q1_dispatch.png, fig_q1_soc.png}
-复现: python PKG/code/q1/fig_q1.py
+复现: python code/q1/fig_q1.py
 """
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
@@ -19,7 +19,7 @@ import pandas as pd
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 
-ROOT = Path(__file__).resolve().parents[2]           # PKG/
+ROOT = Path(__file__).resolve().parents[2]           # 条目根目录/
 SRC = ROOT / "results" / "q1_dispatch.csv"
 OUT = ROOT / "figures"
 OUT.mkdir(parents=True, exist_ok=True)

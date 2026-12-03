@@ -19,7 +19,7 @@
    sin/cos"的实证对比（树模型重要性即"等一手模型筛选"的落地）。
 
 产出：results/q2_feature_screen.csv、results/q2_feature_selected.json
-复现：python PKG/code/q2/task1_features.py   （SEED=42）
+复现：python code/q2/task1_features.py   （SEED=42）
 """
 import sys
 sys.stdout.reconfigure(encoding="utf-8")

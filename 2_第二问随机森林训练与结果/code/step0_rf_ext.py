@@ -8,12 +8,12 @@
 lag7 特征完整所需最早预测日),产出 1 月的因果预报,仅供残差历史使用。
 
 一致性保证:di>=31(2-12 月)训练集与原跑完全相同(= valid & di<=d-1),
-预测与 results/q2_pred_rf_{series}.csv 一致到 1e-6(kW;n_jobs 并行
+预测与参照结果 q2_pred_rf_{series}.csv 一致到 1e-6(kW;n_jobs 并行
 求和顺序的浮点噪声量级),脚本内自校验。
 
 产出:results/q2_pred_rf_ext_{load,pv}.csv
      (索引 2025-01-09..12-31,357 天;2-12 月与原文件逐位一致)
-复现:python PKG/问题2随机规划/step0_rf_ext.py   (SEED=42)
+复现:python code/step0_rf_ext.py   (SEED=42; 参照完整仓库文件，本包内自校验段跳过)
 """
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
@@ -26,8 +26,8 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-ROOT3 = HERE.parents[0]                        # PKG
-PROJECT = HERE.parents[1]                      # PKG/
+ROOT3 = HERE.parents[0]                        # 条目根目录
+PROJECT = HERE.parents[1]                      # 包顶层目录
 ROOT2 = PROJECT / "国赛2"                       # 参照结果(只读)
 OLDQ2 = PROJECT / "国赛" / "code" / "q2"        # 原实现(只读 import)
 sys.path.insert(0, str(OLDQ2))

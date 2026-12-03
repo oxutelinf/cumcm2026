@@ -16,7 +16,7 @@ LSTM 训练窗口 y[:R] 同样只含过去。SEED=42 全程固定。
 
 产出：results/q2_model_eval.csv、q2_pred_{model}_{series}.csv（6 张全年预测表）、
       q2_forecasts_{load,pv}.csv（终选，与优化层衔接）、q2_forecast_summary.json
-复现：python PKG/code/q2/task2_forecast.py   （SEED=42）
+复现：python code/q2/task2_forecast.py   （SEED=42）
 """
 import sys
 sys.stdout.reconfigure(encoding="utf-8")

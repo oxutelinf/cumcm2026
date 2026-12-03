@@ -11,9 +11,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-# 2026-09-11 本地适配：原为基线机器路径 (本地数据目录)，
-# 现指向本仓库 PKG（附件在 data/，终选预测在 results/），算法与口径未动
-ROOT = Path(__file__).resolve().parents[1]          # PKG/
+# 2026-09-11 本地适配：数据路径指向本包结构（附件在顶层 附件/，终选预测在 results/），算法与口径未动
+ROOT = Path(__file__).resolve().parents[1]          # 条目根目录/
 ATT = ROOT.parent / "附件"                     # 附件1/2,打包指向顶层附件目录
 FCST_DIR = ROOT / "results"                          # q2_forecasts_*.csv 终选
 SP_DIR = ROOT / "问题2随机规划"

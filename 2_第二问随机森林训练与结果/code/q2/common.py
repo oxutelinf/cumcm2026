@@ -19,7 +19,7 @@ v2 口径（用户 2026-09-11 下午定管线、当晚定结算）：
    作为次日两层优化的输入（滚动闭环用真实值）。settle_by_plan 为上一版"按计划
    执行"口径的确定性公式，仅留作自检对照。
 
-复现：python PKG/code/q2/common.py   （自我验证：Q1 数据复现 35126.95）
+复现：python code/q2/common.py   （自我验证：Q1 数据复现 35126.95）
 """
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
@@ -32,7 +32,7 @@ from scipy.optimize import linprog
 from scipy.sparse import coo_matrix
 
 SEED = 42
-ROOT = Path(__file__).resolve().parents[2]        # PKG/
+ROOT = Path(__file__).resolve().parents[2]        # 条目根目录/
 ATT = ROOT.parent / "附件"   # 打包时指向支撑材料顶层附件目录
 RESULTS = ROOT / "results"
 FIGURES = ROOT / "figures"

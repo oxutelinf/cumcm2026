@@ -10,7 +10,7 @@
 6. result1 计划购电量表行 (A,B] 填附件 1 标签为 B 的段；末行 (0:00+1,0:10+1] 循环等同 (0:00,0:10]。
 
 产出：results/{result1.xlsx, q1_summary.json, q1_dispatch.csv}
-复现：python PKG/code/q1/solve_q1.py
+复现：python code/q1/solve_q1.py
 """
 import sys
 sys.stdout.reconfigure(encoding="utf-8")
@@ -26,7 +26,7 @@ from scipy.optimize import linprog
 SEED = 42
 np.random.seed(SEED)
 
-ROOT = Path(__file__).resolve().parents[2]   # PKG/
+ROOT = Path(__file__).resolve().parents[2]   # 条目根目录/
 ATT1 = ROOT / "data" / "附件1.xlsx"
 TPL = ROOT / "data" / "附件5" / "result1.xlsx"
 OUTDIR = ROOT / "results"
